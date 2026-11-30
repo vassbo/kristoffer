@@ -832,6 +832,151 @@ const advent = {
             verse: ["Men det skjedde mens de var der, da kom tiden da hun skulle føde. Og hun fødte sin sønn, den førstefødte. Hun svøpte ham og la ham i en krybbe, fordi det ikke var rom for dem i herberget.", "Lukas 2:6-7"]
         },
         { title: "GOD JUL! John 1:1-5, 10-14,18", song: "3pM5C41QcnU" }
+    ],
+    2026: [
+        {
+            title: "DO YOU HEAR WHAT I HEAR?",
+            song: "tjyBRB_ztXE",
+            verse: [
+                "I dag er det født dere en frelser i Davids by; han er Messias, Herren. Og dette skal dere ha til tegn: Dere skal finne et barn som er svøpt og ligger i en krybbe.» Med ett var engelen omgitt av en himmelsk hærskare, som lovpriste Gud og sang: «Ære være Gud i det høyeste, og fred på jorden blant mennesker Gud har glede i!»",
+                "Lukas 2:11-14"
+            ]
+        },
+        {
+            title: "Little Drummer Boy",
+            song: "B12lO-gv1c0",
+            stop: 328,
+            verse: [
+                "Da de så stjernen, ble de fylt av jublende glede. De gikk inn i huset og fikk se barnet hos moren, Maria, og de falt på kne og hyllet ham. Så åpnet de skrinene sine og bar fram gaver til barnet: gull, røkelse og myrra.",
+                "Matteus 2:10-11"
+            ]
+        },
+        {
+            title: "Let There Be Light - Christmas Christian Spoken Word Poem 2021",
+            song: "bLSamFZ_q2w",
+            verse: ["For Gud, som sa: «Lys skal stråle fram fra mørket», han har også latt lyset skinne i våre hjerter, for at kunnskapen om Guds herlighet i Jesu Kristi ansikt skal lyse fram.", "2. Korinter 4:6"]
+        },
+        {
+            title: "Messiah",
+            song: "D14wX0K9XJQ",
+            verse: [
+                "For et barn er oss født, en sønn er oss gitt. Herreveldet er lagt på hans skulder. Han har fått navnet Underfull rådgiver, Veldig Gud, Evig far, Fredsfyrste. Så skal herreveldet være stort og freden uten ende over Davids trone og hans kongerike. Han skal gjøre det fast og holde det oppe ved rett og rettferdighet fra nå og for alltid. Herren over hærskarene skal gjøre dette i sin brennende iver.",
+                "Jesaja 9:6-7"
+            ]
+        },
+        {
+            title: "THROUGH THIS KING (A SPOKEN WORD)",
+            song: "AxlBeyRPYoo",
+            stop: 104,
+            verse: ["Bryt ut i jubel, datter Sion! Rop av glede, datter Jerusalem! Se, din konge kommer til deg, rettferdig og rik på seier, fattig er han og rir på et esel, på en eselfole.", "Sakarja 9:9"]
+        },
+        { title: "Do You Have Room?", song: "6AbigprBzIo", verse: ["Og mens de var der, kom tiden da hun skulle føde, og hun fødte sin sønn, den førstefødte. Hun svøpte ham og la ham i en krybbe, for det var ikke husrom for dem.", "Lukas 2:6-7"] },
+        {
+            title: "Mary did you Know",
+            song: "J1iTuNHpFQM",
+            verse: [
+                "Men engelen sa til henne: «Frykt ikke, Maria! For du har funnet nåde hos Gud. Hør! Du skal bli med barn og føde en sønn, og du skal gi ham navnet Jesus. Han skal være stor og kalles Den høyestes Sønn, og Herren Gud skal gi ham hans far Davids trone. Han skal være konge over Jakobs hus til evig tid; det skal ikke være ende på hans kongedømme.»",
+                "Lukas 1:30-33"
+            ]
+        },
+        {
+            title: "Still Wonder | Spoken Word | Christmas 2024",
+            song: "79yOcne_oxs",
+            verse: ["Hold opp! Kjenn at jeg er Gud. Jeg er opphøyd over folkeslag, opphøyd på jorden.", "Salmene 46:11"]
+        },
+        {
+            title: "STILL",
+            song: "TRmNBbR9D24",
+            verse: [
+                "Da englene hadde forlatt dem og vendt tilbake til himmelen, sa gjeterne til hverandre: «La oss gå inn til Betlehem for å se dette som har hendt, og som Herren har kunngjort for oss.» Og de skyndte seg av sted og fant Maria og Josef og det lille barnet som lå i krybben. Da de fikk se ham, fortalte de alt som var blitt sagt dem om dette barnet. Alle som hørte på, undret seg over det gjeterne fortalte. Men Maria tok vare på alt som ble sagt, og grunnet på det i sitt hjerte. Gjeterne dro tilbake. De lovet og priste Gud for alt de hadde hørt og sett; alt var slik som det var sagt dem.",
+                "Lukas 2:15-20"
+            ]
+        },
+        {
+            title: "The Christmas Song That Doesn't End at the Manger",
+            song: "EnNTX3ly0B4",
+            verse: [
+                "Han var i Guds skikkelse og så det ikke som et rov å være Gud lik,  men ga avkall på sitt eget, tok på seg tjenerskikkelse og ble mennesker lik. Da han sto fram som menneske, fornedret han seg selv og ble lydig til døden, ja, døden på korset. Derfor har også Gud opphøyd ham til det høyeste og gitt ham navnet over alle navn. I Jesu navn skal derfor hvert kne bøye seg, i himmelen, på jorden og under jorden, og hver tunge skal bekjenne at Jesus Kristus er Herre, til Gud Faders ære!",
+                "Filipperne 2:6-11"
+            ]
+        },
+        { title: "Behold The Lamb", song: "KsepyJ6V6xM", verse: ["Dagen etter ser han Jesus komme gående mot seg, og han sier: «Se, Guds lam, som bærer bort verdens synd!", "Johannes 1:29"] },
+        {
+            title: "Christmas Medley",
+            song: "3T5-7wxqE2c",
+            verse: [
+                "En kvist skal skyte opp fra Isais stubbe, og et skudd skal spire fram fra hans røtter. Herrens ånd skal hvile over ham, en Ånd med visdom og forstand, en Ånd med råd og styrke, en Ånd som gir kunnskap og frykt for Herren.",
+                "Jesaja 11:1-2"
+            ]
+        },
+        { title: "His Name is Jesus", song: "3ynsKEGtTbI", stop: 246, verse: ["Hun skal føde en sønn, og du skal gi ham navnet Jesus, for han skal frelse sitt folk fra deres synder.»", "Matteus 1:21"] },
+        {
+            title: "The Nativity [Christmas Spoken Word]",
+            song: "QB-IvNnw7vY",
+            captions: true,
+            verse: ["Men i tidens fylde sendte Gud sin Sønn, født av en kvinne og født under loven. Han skulle kjøpe fri dem som sto under loven, så vi kunne få retten til å være Guds barn.", "Galaterne 4:4-5"]
+        },
+        {
+            title: "O Come, O Come Emmanuel | From DRUMMER BOY",
+            song: "ecow8UJOln0",
+            stop: 155,
+            verse: ["Derfor skal Herren selv gi dere et tegn: Se, den unge jenta skal bli med barn og føde en sønn, og hun skal gi ham navnet Immanuel.", "Jesaja 7:14"]
+        },
+        {
+            title: "O Come All Ye Faithful (Hallelujah)",
+            song: "fx-H8AYF41s",
+            verse: [
+                "Kom, la oss juble for Herren, hylle vår frelses klippe! La oss gå fram for ham med lovsang, hylle ham med sang og spill! For Herren er en stor Gud, en stor konge over alle guder. Han har jordens dyp i sin hånd, fjelltoppene tilhører ham. Havet er hans, han har skapt det, hendene hans har formet det faste landet. Kom, la oss knele og kaste oss ned, bøye kne for Herren, vår skaper! For han er vår Gud, vi er folket han gjeter, flokken i hans hånd. Ville dere bare høre hans røst i dag!",
+                "Salmene 95:1-7"
+            ]
+        },
+        {
+            title: "Joy to the World! | A Christmas Choir Medley",
+            song: "a9TSC77qVqU",
+            stop: 275,
+            verse: [
+                "Rop av glede for Herren, all jorden! Bryt ut i jubel, syng og spill! Syng for Herren og spill på lyre, spill på lyre, la sangen tone, spill på trompeter, la hornet klinge, rop av glede for kongens ansikt, for Herren!",
+                "Salmene 98:4-6"
+            ]
+            // verse: ["Syng for Herren, syng en ny sang. Syng for Herren, all jorden! Syng for Herren, velsign hans navn. Forkynn hans frelse fra dag til dag! Fortell blant folkeslag om hans herlighet, blant alle folk om hans under!", "Salmene 96:1-3"]
+        },
+        { title: "Advent God With Us", song: "G-A15UHf7jw", captions: true, verse: ["Se, jomfruen skal bli med barn og føde en sønn, og de skal gi ham navnet Immanuel – det betyr: Gud med oss.", "Matteus 1:23"] },
+        {
+            title: "CAROL OF THE BELLS",
+            song: "u8PEOUwzFJM",
+            stop: 164,
+            verse: [
+                "I begynnelsen var Ordet. Ordet var hos Gud, og Ordet var Gud. Han var i begynnelsen hos Gud. Alt er blitt til ved ham, uten ham er ikke noe blitt til. Det som ble til i ham, var liv, og livet var menneskenes lys. Lyset skinner i mørket, og mørket har ikke overvunnet det.",
+                "Johannes 1:1-5"
+            ]
+        },
+        {
+            title: "Repeat The Sounding Joy",
+            song: "64EXBa884w8",
+            verse: ["Hvor vakre de er der de løper over fjellene, føttene til den som bringer bud, forkynner fred, bringer godt budskap, forkynner frelse og sier til Sion: «Din Gud er konge!»", "Jesaja 52:7"]
+        },
+        {
+            title: "Broken Dreams",
+            song: "jrViu72fXXo",
+            verse: [
+                "Herren Guds ånd er over meg, for Herren har salvet meg. Han har sendt meg for å forkynne et godt budskap for hjelpeløse, for å forbinde dem som har et knust hjerte, rope ut frihet for dem som er i fangenskap, og frigjøring for dem som er bundet,",
+                "Jesaja 61:1"
+            ]
+        },
+        {
+            title: "God Became Man || Christmas Spoken Word Poetry",
+            song: "7v9OcTS-9Nc",
+            verse: ["Og Ordet ble menneske og tok bolig iblant oss, og vi så hans herlighet, en herlighet som den enbårne Sønn har fra sin Far, full av nåde og sannhet.", "Johannes 1:14"]
+        },
+        {
+            title: "BREATH OF HEAVEN",
+            song: "yr19B_nJKLA",
+            verse: [
+                "Da sa Maria: «Min sjel opphøyer Herren, og min ånd fryder seg i Gud, min frelser. For han har sett til sin tjenestekvinne i hennes fattigdom. Og se, fra nå av skal alle slekter prise meg salig, for store ting har han gjort mot meg, han, den mektige; hellig er hans navn. Fra slekt til slekt varer hans miskunn over dem som frykter ham. Han gjorde storverk med sin sterke arm; han spredte dem som bar hovmodstanker i hjertet. Han støtte herskere ned fra tronen og løftet opp de lave. Han mettet de sultne med gode gaver, men sendte de rike tomhendte fra seg. Han tok seg av Israel, sin tjener, og husket på sin miskunn slik han lovet våre fedre, Abraham og hans ætt, til evig tid.»",
+                "Lukas 1:46-55"
+            ]
+        },
+        { title: "GOD JUL! The Christmas Story from Luke 2:1-20", song: "_olUsOsF3BA" }
     ]
 }
 
@@ -855,9 +1000,9 @@ const openAllDoors = false
 // The Earth Stood Still: https://www.youtube.com/watch?v=JuWxsSNN_OA
 
 /// SONGS (Christmas Music Jesus) ///
-// Mary Did You Know: IZ3N0Cmhhgc, DJh22Q0CfZo, zP0MqAJ4fss, C7gi8hb9yBQ, Af73Qt1kkhk, Af73Qt1kkhk, 74d9d306GFY
+// Mary Did You Know: IZ3N0Cmhhgc, DJh22Q0CfZo, zP0MqAJ4fss, C7gi8hb9yBQ, Af73Qt1kkhk, Af73Qt1kkhk, 74d9d306GFY, eZa0SmrK-fM
 // O Come All Ye Faithful: zHlVKffU184, CljN1YIxHiI
-// O Come O Come Emmanuel: smgoabnkBYE, SkvYR4BcHYc, AdR79P-2ewo, s37jTZUY05U, m4DoEaanqeE
+// O Come O Come Emmanuel: smgoabnkBYE, SkvYR4BcHYc, AdR79P-2ewo, s37jTZUY05U, m4DoEaanqeE, 5abUq4ru01M
 // O Holy Night: _U9sEax4AoM, CO6OZIY-lYw, UVDfhp1ishs, HdTbfmJe1O8
 // Angels We Have Heard on High: 8V7sLV2uqIs, J9LDKg6Pf3A
 // Little Drummer Boy: 5l1CS0Jhk90, 6I3ZM2XUk48, 6IKD2siQ3iE
@@ -868,7 +1013,7 @@ const openAllDoors = false
 // Silent Night: I6vG43-j8EA, PSxARMkZBkQ
 // Hosanna Noel: eGMjopX7aNk
 // Come Home for Christmas: Ot0Tiqju3Bs
-// Do You Hear What I Hear?: wIQQDYaoWpc
+// Do You Hear What I Hear?: wIQQDYaoWpc, tjVZLW1dUMM
 // Your Praise Goes On: WbfjMlzwGE0
 // Himmel på jord: gmcr6x5Cjbk
 // For Unto Us: I48qjHEjqkM
@@ -878,7 +1023,7 @@ const openAllDoors = false
 // Away in a Manger: BXYmrwdOkQk
 // The First Noel: L9ZkXx5qwF8
 // Mary's Boy Child: KTsDS08HT9A
-// He is the Gift: q2RSNNJ9ppc
+// He is the Gift: q2RSNNJ9ppc, ZNACp1nrT8U
 // In a Manger: U4Nl0cAMcHs
 // We Three Kings: E0BJonwPCds
 // Son of God: 4OvsqB-y4oI
@@ -890,6 +1035,7 @@ const openAllDoors = false
 // O Come, Emmanuel: SHd2zQQsHUw
 // Prince of Peace & Silent Night: 6lpuu5DgxQA
 // BORN TO BRING US JOY: 7x8Y2ai2NiE
+// The Greatest Gift Isn’t Under a Tree | The Gift of a King: Zalo6q0PNOs
 
 /// Other Songs ///
 // For God Is With Us: 9HErRFLapu4
@@ -918,10 +1064,9 @@ const openAllDoors = false
 // Luke 2:1-7 (NIV): 98SFaJ9F6CM
 // The Mystery of Christmas: a3PTlkHwCGs
 // Let the Record Reflect Light: hCh-Vmq6kLQ
-// The Nativity [Christmas Spoken Word]: QB-IvNnw7vY
-// Advent God With Us: G-A15UHf7jw
 // A Christmas Poem: 5cWHVjiMFhI
-// The Christmas Story from Luke 2:1-20: _olUsOsF3BA
+// The Birth Announcement || Christmas Spoken Word Poetry: xfWApnxb0Z4
+// A Special Christmas Presentation: The Shepherd: 9DmTXsg3AWY
 
 /// "Silent Words" ///
 // Silent Night: Drkh5-rdSEU
@@ -942,7 +1087,7 @@ const openAllDoors = false
 
 /// Not allowed songs ///
 // Breath Of Heaven (Mary's Song): czUrk0khB7I, FWo3qlqyW1c
-// Mary Did You Know: ghrkDTbZAa0, D1ptNwE7K8o, hBXaCoUnAbE
+// Mary Did You Know: ghrkDTbZAa0, D1ptNwE7K8o, hBXaCoUnAbE, VxGnMtZUW04
 // O Holy Night: qjOMoZe9wg4, uj1psts_qTc, OsfGJuugPUk, _wW4R4lfUQI, fdbXU3oZ4h4
 // Silent Night: p-8xM8L1LWY
 // Noel (He Is Born): qDyA9W9CaeQ
@@ -979,6 +1124,9 @@ const openAllDoors = false
 // Christmas Is Jesus: glIF41j599w
 // O Come All Ye Faithful: XeBBYs108SA
 // O Little Town of Bethlehem: ZgS5qA67_HQ
+// The Moment The Whole World Changed: Fk7MKGLEaZ0
+// MORE THAN JUST A BABY: OmV65KGFvKc
+// JVKE, Forrest Frank - CHRISTmas: oWOgxcQYsiU
 
 /// Not allowed videos ///
 // Simple: ka_SC87yI7c
