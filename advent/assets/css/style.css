@@ -206,7 +206,7 @@ select:hover {
 
 @media screen and (max-width: 660px) {
     :root {
-        --calendar-width: min(calc(100vw - 32px), 18vh);
+        --calendar-width: calc(100vw - 48px);
     }
 
     #doors,
