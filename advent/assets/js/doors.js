@@ -89,6 +89,7 @@ function openDoor(day) {
         if (advent[year][day].captions !== undefined) captions = true
         else captions = false
         if (tag === undefined) createEmbed()
+        else if (player === undefined) return
         else if (player.getVideoData() === undefined || player.getVideoData().video_id !== id) player.loadVideoById(id)
         else player.playVideo()
     } // else console.log('Bra forsøk!');
